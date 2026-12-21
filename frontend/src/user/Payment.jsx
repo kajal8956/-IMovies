@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import "../styles/payment.css";
+import API_URL from "../services/api";
 
 const money = (amount) =>
   `₹${Number(amount || 0).toLocaleString("en-IN")}`;
@@ -253,7 +254,7 @@ function Payment() {
       setProcessing(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/bookings",
+        `${API_URL}/bookings`,
         {
           method: "POST",
           headers: {

@@ -1,4 +1,3 @@
-
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -21,8 +20,9 @@ import {
   LayoutGrid,
 } from "lucide-react";
 import "../styles/bookingDetails.css";
+import API_URL from "../services/api";
 
-const API = "http://localhost:5000/api";
+const API = API_URL;
 
 export default function BookingDetails() {
   const navigate = useNavigate();

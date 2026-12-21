@@ -1,11 +1,10 @@
-
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import "../styles/userHome.css";
+import API_URL from "../services/api";
 
-const API_URL = "http://localhost:5000/api";
 
 const movies = [
   { id: "zSWdZVtXT7E", title: "Interstellar", language: "English", genre: "Sci-Fi / Adventure", year: "2014", category: "CLASSIC" },

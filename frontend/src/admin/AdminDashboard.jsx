@@ -1,9 +1,9 @@
-
 import { useCallback, useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "../styles/adminDashboard.css";
+import API_URL from "../services/api";
 
-const API = "http://localhost:5000/api/admin";
+const API = `${API_URL}/admin`;
 
 const emptyMovie = {
   title: "",
