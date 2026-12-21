@@ -1,0 +1,1059 @@
+
+.eticket-page {
+  min-height: 100vh;
+  background: #090909;
+  color: #f5f1ef;
+  font-family: inherit;
+  overflow: hidden;
+}
+
+.eticket-page * {
+  box-sizing: border-box;
+}
+
+/* Navbar */
+
+.eticket-header {
+  width: 100%;
+  background: #0c0c0c;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.eticket-header-inner {
+  width: min(1180px, calc(100% - 48px));
+  min-height: 76px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.eticket-brand,
+.eticket-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  background: transparent;
+  color: #f5f1ef;
+  font: inherit;
+  cursor: pointer;
+}
+
+.eticket-brand {
+  font-size: 19px;
+  font-weight: 850;
+  letter-spacing: 1.5px;
+}
+
+.eticket-brand-icon,
+.eticket-mini-logo {
+  display: grid;
+  place-items: center;
+  background: #d91f32;
+  color: #ffffff;
+  font-style: italic;
+  font-weight: 900;
+}
+
+.eticket-brand-icon {
+  width: 31px;
+  height: 31px;
+  border-radius: 8px;
+  font-size: 22px;
+}
+
+.eticket-nav-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #aaa3a0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.eticket-nav-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #df3044;
+  box-shadow: 0 0 12px rgba(223, 48, 68, 0.6);
+}
+
+.eticket-home-link {
+  color: #c9c2bf;
+  font-size: 13px;
+  font-weight: 650;
+  transition: color 0.25s ease;
+}
+
+.eticket-home-link:hover {
+  color: #ef4053;
+}
+
+.eticket-home-link span {
+  color: #ed3044;
+  font-size: 18px;
+}
+
+/* Main container */
+
+.eticket-container {
+  width: min(1040px, calc(100% - 48px));
+  margin: auto;
+  padding: 53px 0 48px;
+}
+
+/* Page heading */
+
+.eticket-page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding-bottom: 42px;
+}
+
+.eticket-eyebrow {
+  display: block;
+  color: #e33448;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 2.2px;
+}
+
+.eticket-page-heading h1 {
+  margin: 10px 0 8px;
+  color: #f6f2ef;
+  font-size: clamp(34px, 5vw, 47px);
+  font-weight: 850;
+  letter-spacing: -2px;
+  line-height: 1.1;
+}
+
+.eticket-page-heading h1 span {
+  color: #e52b40;
+}
+
+.eticket-page-heading p {
+  margin: 0;
+  color: #928b88;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.eticket-booking-count {
+  width: 100px;
+  min-width: 100px;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  background: linear-gradient(145deg, #191313, #111111);
+}
+
+.eticket-booking-count > span,
+.eticket-booking-count small {
+  color: #a69b98;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.eticket-booking-count strong {
+  margin: 2px 0;
+  color: #f5eeee;
+  font-size: 31px;
+  line-height: 1.1;
+  font-weight: 850;
+}
+
+/* Ticket section */
+
+.eticket-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 21px;
+}
+
+.eticket-section-heading h2 {
+  margin: 7px 0 0;
+  color: #f5f1ef;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+
+.eticket-print-button {
+  min-height: 40px;
+  padding: 0 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 6px;
+  background: #151515;
+  color: #e9e3e0;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.eticket-print-button:hover {
+  border-color: #e22c40;
+  background: #211013;
+  color: #ff5264;
+}
+
+.eticket-print-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.eticket-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Ticket card */
+
+.eticket-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 185px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 11px;
+  background: #141414;
+  box-shadow: 0 15px 38px rgba(0, 0, 0, 0.22);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.eticket-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(225, 45, 65, 0.45);
+}
+
+/* Main ticket area */
+
+.eticket-main {
+  min-width: 0;
+  padding: 21px 24px 17px;
+}
+
+.eticket-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.eticket-card-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e9e3e0;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1.6px;
+}
+
+.eticket-mini-logo {
+  width: 23px;
+  height: 23px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.eticket-confirmed {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #69d49c;
+  font-size: 8px;
+  font-weight: 850;
+  letter-spacing: 0.9px;
+  white-space: nowrap;
+}
+
+.eticket-confirmed span {
+  width: 16px;
+  height: 16px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(68, 196, 130, 0.13);
+  font-size: 10px;
+}
+
+/* Movie information */
+
+.eticket-movie-area {
+  display: flex;
+  gap: 21px;
+  padding: 21px 0;
+}
+
+.eticket-poster {
+  width: 125px;
+  min-width: 125px;
+  height: 174px;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #251416;
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.3);
+}
+
+.eticket-poster img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.eticket-poster-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(145deg, #42151d, #111111 75%);
+}
+
+.eticket-poster-fallback strong {
+  color: #f7eded;
+  font-size: 39px;
+  font-weight: 900;
+  font-style: italic;
+}
+
+.eticket-poster-fallback span {
+  color: #e6384c;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.eticket-movie-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.eticket-ticket-type {
+  color: #9b918e;
+  font-size: 8px;
+  font-weight: 850;
+  letter-spacing: 1.6px;
+}
+
+.eticket-ticket-type span {
+  color: #e22d42;
+  padding: 0 4px;
+}
+
+.eticket-movie-info h2 {
+  margin: 10px 0 7px;
+  color: #f7f2ef;
+  font-size: clamp(19px, 2.5vw, 25px);
+  font-weight: 850;
+  letter-spacing: -0.6px;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.eticket-theatre {
+  margin: 0;
+  color: #a69e9a;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.eticket-theatre span {
+  margin-right: 4px;
+  color: #e33a4d;
+  font-size: 15px;
+}
+
+.eticket-info-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 0.8fr 1fr;
+  gap: 13px;
+  margin-top: 24px;
+}
+
+.eticket-info-item {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.eticket-info-item span {
+  color: #79716e;
+  font-size: 8px;
+  font-weight: 850;
+  letter-spacing: 1.1px;
+}
+
+.eticket-info-item strong {
+  color: #e9e3e0;
+  font-size: 10px;
+  font-weight: 750;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.eticket-info-item strong.eticket-seat {
+  color: #ff4a5e;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+/* Ticket footer */
+
+.eticket-main-footer {
+  padding-top: 14px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.14);
+}
+
+.eticket-main-footer > div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.eticket-main-footer span {
+  color: #77706d;
+  font-size: 8px;
+  font-weight: 850;
+  letter-spacing: 1.1px;
+}
+
+.eticket-main-footer strong {
+  color: #dcd5d2;
+  font-size: 10px;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+.eticket-main-footer .eticket-price {
+  text-align: right;
+}
+
+.eticket-main-footer .eticket-price strong {
+  color: #f3eeeb;
+  font-size: 14px;
+}
+
+/* QR stub */
+
+.eticket-stub {
+  position: relative;
+  min-width: 0;
+  padding: 19px 14px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  border-left: 1px dashed rgba(255, 255, 255, 0.23);
+  background: linear-gradient(155deg, #291316, #1a1011 75%);
+}
+
+.eticket-stub::before,
+.eticket-stub::after {
+  content: "";
+  position: absolute;
+  left: -10px;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: #090909;
+}
+
+.eticket-stub::before {
+  top: -10px;
+}
+
+.eticket-stub::after {
+  bottom: -10px;
+}
+
+.eticket-stub-heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.eticket-stub-heading > span {
+  color: #b6a5a2;
+  font-size: 8px;
+  font-weight: 850;
+  letter-spacing: 1.7px;
+}
+
+.eticket-stub-heading strong {
+  color: #f8eeee;
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.eticket-stub-heading small {
+  color: #a89b98;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.eticket-qr-box {
+  width: 112px;
+  height: 112px;
+  margin: 10px auto 7px;
+  padding: 4px;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  background: #ffffff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+.eticket-qr-box svg {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.eticket-qr-caption {
+  color: #c2b5b1;
+  font-size: 7px;
+  font-weight: 850;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.eticket-stub-seat {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.17);
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.17);
+}
+
+.eticket-stub-seat span {
+  color: #aa9a97;
+  font-size: 8px;
+  font-weight: 850;
+  letter-spacing: 1.4px;
+}
+
+.eticket-stub-seat strong {
+  color: #ff5265;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.eticket-stub-bottom {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.eticket-stub-bottom span {
+  color: #a99b97;
+  font-size: 7px;
+  font-weight: 850;
+  letter-spacing: 0.8px;
+}
+
+.eticket-stub-bottom strong {
+  color: #e83a4e;
+  font-size: 17px;
+  font-weight: 900;
+  font-style: italic;
+}
+
+/* Bottom area */
+
+.eticket-bottom {
+  margin-top: 34px;
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  background: #111111;
+}
+
+.eticket-bottom-message {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.eticket-bottom-icon {
+  color: #e43a4e;
+  font-size: 23px;
+}
+
+.eticket-bottom-message strong {
+  color: #eee8e5;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.eticket-bottom-message p {
+  margin: 4px 0 0;
+  color: #89817e;
+  font-size: 11px;
+}
+
+.eticket-home-button,
+.eticket-empty button {
+  min-height: 42px;
+  padding: 0 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid #df293e;
+  border-radius: 5px;
+  background: #d91f32;
+  color: #ffffff;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.eticket-home-button:hover,
+.eticket-empty button:hover {
+  transform: translateY(-2px);
+  background: #f02c42;
+  border-color: #f02c42;
+}
+
+.eticket-home-button span,
+.eticket-empty button span {
+  font-size: 17px;
+}
+
+/* Footer */
+
+.eticket-footer {
+  padding: 22px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  color: #716b68;
+  text-align: center;
+  font-size: 11px;
+}
+
+/* Empty state */
+
+.eticket-empty {
+  min-height: 100vh;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #090909;
+  color: #f5f1ee;
+  text-align: center;
+}
+
+.eticket-empty-icon {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 22px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(226, 44, 64, 0.35);
+  border-radius: 50%;
+  background: rgba(226, 44, 64, 0.1);
+  color: #ef4053;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.eticket-empty h2 {
+  margin: 13px 0 9px;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.eticket-empty p {
+  max-width: 430px;
+  margin: 0 0 23px;
+  color: #99918e;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Tablet */
+
+@media (max-width: 760px) {
+  .eticket-container {
+    width: calc(100% - 34px);
+    padding-top: 40px;
+  }
+
+  .eticket-card {
+    grid-template-columns: minmax(0, 1fr) 155px;
+  }
+
+  .eticket-main {
+    padding: 17px;
+  }
+
+  .eticket-movie-area {
+    gap: 14px;
+  }
+
+  .eticket-poster {
+    width: 100px;
+    min-width: 100px;
+    height: 150px;
+  }
+
+  .eticket-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+    margin-top: 17px;
+  }
+
+  .eticket-stub {
+    padding: 17px 10px;
+  }
+
+  .eticket-qr-box {
+    width: 105px;
+    height: 105px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 520px) {
+  .eticket-header-inner {
+    width: calc(100% - 28px);
+    min-height: 65px;
+    gap: 8px;
+  }
+
+  .eticket-brand {
+    font-size: 15px;
+  }
+
+  .eticket-brand-icon {
+    width: 27px;
+    height: 27px;
+    font-size: 19px;
+  }
+
+  .eticket-nav-label {
+    font-size: 8px;
+    letter-spacing: 0.7px;
+  }
+
+  .eticket-home-link {
+    font-size: 11px;
+  }
+
+  .eticket-container {
+    width: calc(100% - 28px);
+    padding-top: 34px;
+  }
+
+  .eticket-page-heading {
+    padding-bottom: 32px;
+  }
+
+  .eticket-page-heading h1 {
+    font-size: 34px;
+  }
+
+  .eticket-page-heading p {
+    max-width: 250px;
+    font-size: 11px;
+  }
+
+  .eticket-booking-count {
+    width: 75px;
+    min-width: 75px;
+    height: 80px;
+  }
+
+  .eticket-booking-count strong {
+    font-size: 25px;
+  }
+
+  .eticket-section-heading h2 {
+    font-size: 21px;
+  }
+
+  .eticket-print-button {
+    min-height: 36px;
+    padding: 0 9px;
+    gap: 5px;
+    font-size: 9px;
+  }
+
+  .eticket-print-button svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .eticket-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .eticket-main {
+    padding: 15px;
+  }
+
+  .eticket-card-top {
+    padding-bottom: 13px;
+  }
+
+  .eticket-movie-area {
+    gap: 13px;
+    padding: 16px 0;
+  }
+
+  .eticket-poster {
+    width: 88px;
+    min-width: 88px;
+    height: 132px;
+  }
+
+  .eticket-movie-info h2 {
+    margin-top: 8px;
+    font-size: 17px;
+  }
+
+  .eticket-theatre {
+    font-size: 10px;
+  }
+
+  .eticket-info-grid {
+    gap: 12px 8px;
+    margin-top: 15px;
+  }
+
+  .eticket-info-item span {
+    font-size: 7px;
+  }
+
+  .eticket-info-item strong {
+    font-size: 9px;
+  }
+
+  .eticket-info-item strong.eticket-seat {
+    font-size: 13px;
+  }
+
+  .eticket-main-footer {
+    padding-top: 12px;
+  }
+
+  .eticket-main-footer span {
+    font-size: 7px;
+  }
+
+  .eticket-main-footer strong {
+    font-size: 9px;
+  }
+
+  .eticket-stub {
+    min-height: 150px;
+    padding: 12px 15px;
+    display: grid;
+    grid-template-columns: 1fr 112px 1fr;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px dashed rgba(255, 255, 255, 0.22);
+    border-left: 0;
+  }
+
+  .eticket-stub::before,
+  .eticket-stub::after {
+    top: -10px;
+    bottom: auto;
+  }
+
+  .eticket-stub::before {
+    left: -10px;
+  }
+
+  .eticket-stub::after {
+    right: -10px;
+    left: auto;
+  }
+
+  .eticket-stub-heading {
+    align-items: flex-start;
+  }
+
+  .eticket-stub-heading strong {
+    font-size: 22px;
+  }
+
+  .eticket-qr-box {
+    width: 104px;
+    height: 104px;
+    margin: 0 auto;
+  }
+
+  .eticket-qr-caption {
+    display: none;
+  }
+
+  .eticket-stub-seat {
+    width: auto;
+    margin: 0;
+    padding: 0;
+    align-items: flex-end;
+    border: 0;
+  }
+
+  .eticket-stub-seat strong {
+    font-size: 20px;
+  }
+
+  .eticket-stub-bottom {
+    display: none;
+  }
+
+  .eticket-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    padding: 17px;
+  }
+
+  .eticket-home-button {
+    width: 100%;
+  }
+}
+
+/* Print */
+
+@media print {
+  @page {
+    size: auto;
+    margin: 10mm;
+  }
+
+  body,
+  .eticket-page {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .eticket-header,
+  .eticket-page-heading,
+  .eticket-section-heading,
+  .eticket-bottom,
+  .eticket-footer {
+    display: none !important;
+  }
+
+  .eticket-container {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .eticket-list {
+    gap: 12px;
+  }
+
+  .eticket-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border: 1px solid #cfcfcf;
+    background: #ffffff !important;
+    box-shadow: none;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .eticket-main {
+    background: #ffffff !important;
+  }
+
+  .eticket-card-brand,
+  .eticket-movie-info h2,
+  .eticket-info-item strong,
+  .eticket-main-footer strong {
+    color: #171717 !important;
+  }
+
+  .eticket-ticket-type,
+  .eticket-theatre,
+  .eticket-info-item span,
+  .eticket-main-footer span {
+    color: #555555 !important;
+  }
+
+  .eticket-stub {
+    background: #f7eeee !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .eticket-stub::before,
+  .eticket-stub::after {
+    background: #ffffff !important;
+  }
+
+  .eticket-stub-heading strong,
+  .eticket-stub-seat strong {
+    color: #c51e32 !important;
+  }
+
+  .eticket-stub-heading > span,
+  .eticket-stub-seat span {
+    color: #555555 !important;
+  }
+
+  .eticket-qr-box {
+    background: #ffffff !important;
+    box-shadow: none;
+  }
+
+  .eticket-card:hover {
+    transform: none;
+  }
+}
