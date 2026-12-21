@@ -1,3 +1,4 @@
+
 require("dotenv").config();
 
 const express = require("express");
@@ -9,9 +10,17 @@ const adminRoutes = require("./routes/adminRoutes");
 
 const app = express();
 
-app.use(cors({
-  origin: "http://localhost:5173",
-}));
+const allowedOrigins = (
+  process.env.FRONTEND_URL || "http://localhost:5173"
+)
+  .split(",")
+  .map((url) => url.trim());
+
+app.use(
+  cors({
+    origin: allowedOrigins,
+  })
+);
 
 app.use(express.json());
 
@@ -28,5 +37,5 @@ app.use("/api/admin", adminRoutes);
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
-  console.log(`IMovies Backend running on http://localhost:${PORT}`);
+  console.log(`IMovies Backend running on port ${PORT}`);
 });
