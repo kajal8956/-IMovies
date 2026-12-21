@@ -167,7 +167,7 @@ exports.createBooking = async (req, res) => {
       [
         bookingReference,
         req.user.id,
-        movieId || null,
+        null,
         movieTitle,
         moviePoster || null,
         theatreName,
